@@ -1,0 +1,91 @@
+{
+  "basics": {
+    "name": "Daman Di-nan YANG",
+    "email": "dmycn@outlook.com",
+    "phone": "+86 18024804888",
+    "website": "https://daman-yang.github.io/",
+    "summary": "Co-founder of Turinno Inc. and UG student in SCUT",
+    "location": {
+      "address": "E5a, Guangzhou Intl Campus, South China University of Technology",
+      "postalCode": "",
+      "city": "Guangzhou",
+      "countryCode": "PRC",
+      "region": ""
+    },
+    "profiles": [
+      {
+        "network": "Feishu Docu",
+        "username": "Daman YANG",
+        "url": "https://citatek-ltd.feishu.cn/docx/RC92dVJjvoJzAfxEh6xc5FT3nLc?from=from_copylink"
+      },
+      {
+        "network": "LinkedIn",
+        "username": "Daman Yeung",
+        "url": "https://www.linkedin.com/in/damanyeung"
+      },
+      {
+        "network": "GitHub",
+        "username": "Daman-Yang",
+        "url": "https://github.com/daman-yang"
+      }
+    ]
+  },
+  "work": [
+    {
+      "company": "Turinno Limited",
+      "area": "CEO, CTO",
+      "region": "Hong Kong & Guangzhou"
+    }
+  ],
+  "education": [
+    {
+      "institution": "South China University of Technology",
+      "area": "B.Eng. in Robotics Engineering",
+      "studyType": "",
+      "startDate": "2024",
+      "endDate": "2028",
+      "gpa": null,
+      "courses": []
+    },
+    {
+      "institution": "Technical University of Munich",
+      "area": "Summer School in Embodied Intelligence and Robotics",
+      "studyType": "",
+      "startDate": "",
+      "endDate": "Aug 2026",
+      "gpa": null,
+      "courses": []
+    }
+  ],
+  "skills": [],
+  "languages": [],
+  "interests": [],
+  "references": [],
+  "publications": [
+    {
+      "name": "Intelligent Perception-based Accompanying Control System for Energy-saving Smart Streetlights",
+      "publisher": "LI Xiangzhi, BAI Feng, WU Zhuoqi, ZHANG Tingyu, WU Jiahong, YANG Dinan, LU Shaofeng",
+      "releaseDate": "",
+      "website": "",
+      "summary": "Under Review at Journal of Computer Applications (CSCD, PKU Core)"
+    }
+  ],
+  "presentations": [
+    {
+      "name": "Pitch of Turinno",
+      "event": "Various competitions, events, oral presentations",
+      "date": "2026",
+      "location": "Guangzhou, Shenzhen, Hong Kong SAR, Remote",
+      "description": ""
+    }
+  ],
+  "portfolio": [
+    {
+      "name": "Please view in Main Page",
+      "category": "portfolio",
+      "date": "",
+      "url": "https://daman-yang.github.io/",
+      "description": ""
+    }
+  ]
+}
