@@ -11,11 +11,11 @@ redirect_from:
 
 Hi!
 
-Welcome to the profile of Daman YANG.
+I am Daman Di-nan YANG, currently a junior undergrad student at **South China University of Technology (華南理工大學, SCUT)**, majoring in **Robotics Engineering** at Shien-Ming Wu School of Intelligent Engineering and minoring in Law. In addition, I will be an exchange student in Spring 2027 at **The Hong Kong University of Science and Technology (香港科技大學, HKUST)**.
 
-I am currently a junior undergrad student in **South China University of Technology (華南理工大學 SCUT)**, majoring in **Robotics Engineering** at Shien-Ming Wu School of Intelligent Engineering and minoring in Law.
+Currently I am having courses on robotics and systems (English-Medium-Instruction) and doing research and development in Prof. Shaofeng LU's research program on Smart Transport Lighting, participating as the person-in-charge of *National Training Program of Innovation and Entrepreneurship for Undergraduates*. Additionally, I am also exploring the domain of HCI and Intelligent Systems, basing on my coursework project **"Vision-based Logistics Grasper Robot Vehicle"** and startup project **"EchoBoard: Desk-space Smart Assistant Keyboard"**. 
 
-Currently I am having academic courses (English-Medium-Instruction) and doing research and development in Prof. Shaofeng LU's research program on Smart Transport Lighting, participating as the person-in-charge of *National Training Program of Innovation and Entrepreneurship for Undergraduates*. Additionally, I am also exploring the domain of HCI and Embodied Intelligence, basing on my coursework project "Vision-based Logistics Grasper Robot Vehicle" and startup project "EchoBoard: Desk-space Smart Assistant Keyboard". My research interests lie in the domain of embedded systems, distributed computing, HCI and IoT. I am expecting more research opportunities!
+**My research interests lie in the domain of intelligent systems, HCI, Human-Centered AI and Ubiquitous Computing. I am expecting more research-industry opportunities!**
 
 Beyond my research pursuits, I am also the co-founder of a **tech startup**, serving Turinno Inc. and taking the responsibility of R&D especially software engineering and AI integration. We mainly focus on **AIoT Smart Hardware** and our first product is a smart low-profile mechanical keyboard equipped with a smart touch bar with mics which is the bridge to our AI agent assistant. It is now at the stage of EVT (Engineering Verification Test). We warmly welcome investors and founders to get in touch with us!
 
